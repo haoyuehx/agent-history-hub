@@ -1,0 +1,16 @@
+[package]
+name = "agent_history_tui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "ahh"
+path = "src/main.rs"
+
+[dependencies]
+agent_history_core = { path = "../core" }
+anyhow.workspace = true
+chrono.workspace = true
+crossterm = "0.28"
+ratatui = "0.29"
